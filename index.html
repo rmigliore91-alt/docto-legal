@@ -76,11 +76,12 @@
     <tbody>
       <tr><td>Correo electrónico</td><td>Lo ingresás al crear la cuenta</td><td>Identificarte e iniciar sesión</td><td>Servidores de Supabase</td></tr>
       <tr><td>Contraseña</td><td>La ingresás al crear la cuenta</td><td>Autenticación. Solo se guarda un hash; nunca tenemos acceso a la contraseña en texto plano.</td><td>Servidores de Supabase</td></tr>
-      <tr><td>Perfil profesional: nombre, género, profesión, especialidad, institución y número de registro profesional (MSPBS)</td><td>Los completás vos; todos los campos son opcionales</td><td>Personalizar la app</td><td>Servidores de Supabase y una copia en tu dispositivo</td></tr>
+      <tr><td>Perfil profesional: nombre, género, profesión, especialidad, institución y número de registro profesional (MSPBS)</td><td>Los completás vos; todos los campos son opcionales</td><td>Personalizar la app y administrar las cuentas</td><td>Servidores de Supabase y una copia en tu dispositivo</td></tr>
       <tr><td>Calculadoras favoritas</td><td>Las marcás en la app</td><td>Sincronizarlas entre tus dispositivos</td><td>Servidores de Supabase y una copia en tu dispositivo</td></tr>
       <tr><td>Notas personales sobre fármacos</td><td>Las escribís vos</td><td>Recordatorios personales</td><td>Solo en tu dispositivo; nunca se envían a nuestros servidores</td></tr>
       <tr><td>Preferencias (tema claro u oscuro) y sesión iniciada</td><td>Uso de la app</td><td>Funcionamiento de la app</td><td>Solo en tu dispositivo</td></tr>
       <tr><td>Datos técnicos: dirección IP, tipo de dispositivo o navegador, sistema operativo, versión de la app y registros de conexión</td><td>Se generan automáticamente al conectarse a nuestros servicios</td><td>Entregar la versión web y las actualizaciones de la app, mantener el servicio funcionando y prevenir abusos</td><td>Proveedores de infraestructura (Supabase y Expo)</td></tr>
+      <tr><td>Estado de la cuenta: rol, fechas de alta y de último ingreso, suspensión y registro de las acciones de un administrador sobre tu cuenta</td><td>Se generan al usar o administrar la cuenta</td><td>Dar soporte, prevenir abusos y dejar constancia de los cambios</td><td>Servidores de Supabase</td></tr>
     </tbody>
   </table>
   </div>
@@ -134,13 +135,14 @@
   <h2 id="seguridad">7. Seguridad</h2>
   <ul>
     <li>Toda la comunicación con nuestros servidores viaja cifrada mediante HTTPS/TLS.</li>
-    <li>Con las reglas de seguridad a nivel de fila, cada cuenta solo puede leer y modificar sus propios datos.</li>
+    <li>Con las reglas de seguridad a nivel de fila, cada cuenta solo puede leer y modificar sus propios datos. La excepción son los administradores de Docto.</li>
+    <li>Los administradores pueden ver tu correo, tu perfil profesional y el estado de tu cuenta, corregir tu perfil, restablecer tu contraseña o suspender la cuenta. No pueden ver tu contraseña ni tus notas, y sus acciones quedan registradas.</li>
     <li>Las contraseñas se almacenan como hash y nunca en texto plano.</li>
   </ul>
   <p>Ningún sistema es completamente invulnerable. Si detectamos un incidente que afecte tus datos, te lo comunicaremos sin demoras indebidas.</p>
 
   <h2 id="conservacion">8. Conservación</h2>
-  <p>Conservamos los datos de tu cuenta mientras esta exista. Cuando la eliminás, borramos de inmediato tu cuenta, tu perfil y tus favoritos de nuestra base de datos. Las copias de seguridad de la infraestructura pueden conservar datos durante un período limitado antes de sobrescribirse. Los registros técnicos se guardan solo el tiempo necesario para operar y proteger el servicio.</p>
+  <p>Conservamos los datos de tu cuenta mientras esta exista. Cuando la eliminás, borramos de inmediato tu cuenta, tu perfil, tus favoritos y el registro de las acciones de administración sobre ella de nuestra base de datos. Las copias de seguridad de la infraestructura pueden conservar datos durante un período limitado antes de sobrescribirse. Los registros técnicos se guardan solo el tiempo necesario para operar y proteger el servicio.</p>
 
   <h2 id="eliminar-cuenta">9. Cómo eliminar tu cuenta y tus datos</h2>
   <h3>Desde la app o la web</h3>
