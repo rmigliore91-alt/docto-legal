@@ -40,9 +40,9 @@
 <body>
 <main>
   <h1>Política de privacidad de Docto</h1>
-  <p class="meta">Vigente desde el 15 de octubre de 2026 · Aplica a la app Docto para Android e iOS (identificador <code>com.pydoctus.app</code>)</p>
+  <p class="meta">Vigente desde el 23 de diciembre de 2026 · Aplica a la app Docto para Android e iOS (identificador <code>com.pydoctus.app</code>) y a su versión web (<a href="https://docto-py.expo.app">docto-py.expo.app</a>)</p>
 
-  <p>Docto es una aplicación de apoyo a la decisión clínica para profesionales y estudiantes de la salud en Paraguay. Reúne un vademécum, la clasificación CIE-10, calculadoras clínicas y un verificador de interacciones. Esta política explica qué datos personales trata la app, para qué los usa, con quién los comparte, cuánto tiempo los conserva y cómo podés ejercer tus derechos, incluida la eliminación de tu cuenta.</p>
+  <p>Docto es una aplicación de apoyo a la decisión clínica para profesionales y estudiantes de la salud en Paraguay. Reúne un vademécum, la clasificación CIE-10, calculadoras clínicas y un verificador de interacciones. Esta política explica qué datos personales trata la app, para qué los usa, con quién los comparte, cuánto tiempo los conserva y cómo podés ejercer tus derechos, incluida la eliminación de tu cuenta. Cuando decimos «la app» nos referimos también a la versión web, salvo que se aclare otra cosa.</p>
 
   <div class="note">
     <p><strong>En resumen:</strong> pedimos solo lo necesario para tu cuenta (correo, contraseña y un perfil profesional opcional) y tus calculadoras favoritas. No vendemos datos, no mostramos publicidad, no usamos analítica ni rastreo de terceros y no accedemos a tu ubicación, contactos, cámara, micrófono ni fotos. Podés eliminar tu cuenta desde la app en cualquier momento.</p>
@@ -80,7 +80,7 @@
       <tr><td>Calculadoras favoritas</td><td>Las marcás en la app</td><td>Sincronizarlas entre tus dispositivos</td><td>Servidores de Supabase y una copia en tu dispositivo</td></tr>
       <tr><td>Notas personales sobre fármacos</td><td>Las escribís vos</td><td>Recordatorios personales</td><td>Solo en tu dispositivo; nunca se envían a nuestros servidores</td></tr>
       <tr><td>Preferencias (tema claro u oscuro) y sesión iniciada</td><td>Uso de la app</td><td>Funcionamiento de la app</td><td>Solo en tu dispositivo</td></tr>
-      <tr><td>Datos técnicos: dirección IP, tipo de dispositivo, sistema operativo, versión de la app y registros de conexión</td><td>Se generan automáticamente al conectarse a nuestros servicios</td><td>Entregar actualizaciones de la app, mantener el servicio funcionando y prevenir abusos</td><td>Proveedores de infraestructura (Supabase y Expo)</td></tr>
+      <tr><td>Datos técnicos: dirección IP, tipo de dispositivo o navegador, sistema operativo, versión de la app y registros de conexión</td><td>Se generan automáticamente al conectarse a nuestros servicios</td><td>Entregar la versión web y las actualizaciones de la app, mantener el servicio funcionando y prevenir abusos</td><td>Proveedores de infraestructura (Supabase y Expo)</td></tr>
     </tbody>
   </table>
   </div>
@@ -103,11 +103,18 @@
   <p>La base del tratamiento es tu consentimiento, que das al crear la cuenta y completar tu perfil, y la necesidad de tratar esos datos para prestarte el servicio. Podés retirar tu consentimiento en cualquier momento eliminando tu cuenta.</p>
 
   <h2 id="dispositivo">5. Datos en tu dispositivo</h2>
+  <h3>En la app para Android e iOS</h3>
   <p>El contenido clínico (vademécum, CIE-10, calculadoras e interacciones) está en una base de datos local, así que la mayor parte de la app funciona sin conexión. En el almacenamiento interno de la app también se guardan tu sesión, una copia de tu perfil y tus favoritos, tus preferencias y tus notas.</p>
   <div class="note">
     <p><strong>Sobre las notas:</strong> se guardan sin cifrar en tu dispositivo, no se sincronizan con tu cuenta y se pierden al desinstalar la app. Cualquier persona con acceso a tu teléfono podría leerlas. No incluyas datos que identifiquen a pacientes. La app te lo recuerda antes de escribir tu primera nota.</p>
   </div>
   <p>Al cerrar sesión se borran de la app tu perfil y tus favoritos. Al desinstalarla se borran todos los datos locales.</p>
+  <h3>En la versión web</h3>
+  <p>El contenido clínico se descarga al abrir la página, por lo que se necesita conexión. Tu sesión, una copia de tu perfil y tus favoritos, tus preferencias y tus notas se guardan en el almacenamiento local de tu navegador. Lo usamos solo para que la app funcione; no usamos cookies publicitarias ni de seguimiento.</p>
+  <div class="note">
+    <p><strong>Si usás una computadora compartida:</strong> cerrá sesión al terminar. Al hacerlo se borran del navegador tu sesión, tu perfil y tus favoritos, pero <strong>tus notas y preferencias no se borran</strong>, y cualquier persona que use ese navegador podría leerlas. Para eliminarlas, borrá los datos del sitio desde la configuración del navegador. No escribas notas en equipos que no sean tuyos.</p>
+    <p>Las notas de la web tampoco se cifran ni se sincronizan con tu cuenta. Algunos navegadores borran estos datos por su cuenta tras un tiempo sin uso.</p>
+  </div>
 
   <h2 id="proveedores">6. Proveedores y transferencias internacionales</h2>
   <p>No compartimos tus datos con terceros con fines comerciales ni publicitarios. Usamos estos proveedores, que tratan los datos por cuenta nuestra y solo para operar la app:</p>
@@ -116,7 +123,7 @@
     <thead><tr><th>Proveedor</th><th>Función</th><th>Datos que trata</th><th>Política</th></tr></thead>
     <tbody>
       <tr><td>Supabase</td><td>Base de datos y autenticación</td><td>Correo, hash de la contraseña, perfil, favoritos y registros técnicos de conexión</td><td><a href="https://supabase.com/privacy">supabase.com/privacy</a></td></tr>
-      <tr><td>Expo (EAS Update)</td><td>Distribución de actualizaciones de la app</td><td>Datos técnicos del dispositivo y de la versión instalada, y dirección IP</td><td><a href="https://expo.dev/privacy">expo.dev/privacy</a></td></tr>
+      <tr><td>Expo (EAS Update y EAS Hosting)</td><td>Distribución de actualizaciones de la app y alojamiento de la versión web</td><td>Datos técnicos del dispositivo o navegador y de la versión de la app, y dirección IP</td><td><a href="https://expo.dev/privacy">expo.dev/privacy</a></td></tr>
       <tr><td>Google Play y Apple App Store</td><td>Distribución e instalación de la app</td><td>Los que cada tienda recopila según sus propias políticas</td><td><a href="https://policies.google.com/privacy">Google</a> · <a href="https://www.apple.com/legal/privacy/">Apple</a></td></tr>
     </tbody>
   </table>
@@ -136,13 +143,13 @@
   <p>Conservamos los datos de tu cuenta mientras esta exista. Cuando la eliminás, borramos de inmediato tu cuenta, tu perfil y tus favoritos de nuestra base de datos. Las copias de seguridad de la infraestructura pueden conservar datos durante un período limitado antes de sobrescribirse. Los registros técnicos se guardan solo el tiempo necesario para operar y proteger el servicio.</p>
 
   <h2 id="eliminar-cuenta">9. Cómo eliminar tu cuenta y tus datos</h2>
-  <h3>Desde la app</h3>
+  <h3>Desde la app o la web</h3>
   <ol>
     <li>Abrí Docto e iniciá sesión.</li>
-    <li>Tocá tu avatar (arriba a la derecha) para ir a <strong>Perfil</strong>.</li>
+    <li>Tocá tu avatar (arriba a la derecha) para ir a <strong>Perfil</strong>. En la web, desde una computadora, hacé clic en tu nombre, abajo a la izquierda.</li>
     <li>Elegí <strong>Eliminar cuenta</strong> y confirmá.</li>
   </ol>
-  <p>Se eliminan de forma permanente tu cuenta, tu correo, tu perfil profesional y tus calculadoras favoritas. Las notas y preferencias locales se borran al desinstalar la app.</p>
+  <p>Se eliminan de forma permanente tu cuenta, tu correo, tu perfil profesional y tus calculadoras favoritas. Las notas y preferencias locales se borran al desinstalar la app o, en la web, al borrar los datos del sitio en el navegador.</p>
   <h3>Sin acceso a la app</h3>
   <p>Escribí a <a href="mailto:roberto.migliore@iribas.com.py?subject=Eliminar%20mi%20cuenta%20de%20Docto">roberto.migliore@iribas.com.py</a> desde el correo con el que te registraste, con el asunto «Eliminar mi cuenta de Docto». Procesamos la solicitud en un plazo máximo de 30 días y te confirmamos por correo cuando esté hecha.</p>
 
