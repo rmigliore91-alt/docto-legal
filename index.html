@@ -79,6 +79,7 @@
       <tr><td>Perfil profesional: nombre, género, profesión, especialidad, institución y número de registro profesional (MSPBS)</td><td>Los completás vos; todos los campos son opcionales</td><td>Personalizar la app y administrar las cuentas</td><td>Servidores de Supabase y una copia en tu dispositivo</td></tr>
       <tr><td>Calculadoras favoritas</td><td>Las marcás en la app</td><td>Sincronizarlas entre tus dispositivos</td><td>Servidores de Supabase y una copia en tu dispositivo</td></tr>
       <tr><td>Notas personales sobre fármacos</td><td>Las escribís vos</td><td>Recordatorios personales</td><td>Solo en tu dispositivo; nunca se envían a nuestros servidores</td></tr>
+      <tr><td>Consultas recientes: las últimas cuatro fichas o calculadoras que abriste</td><td>Uso de la app</td><td>Mostrarlas en la pantalla de inicio</td><td>Solo en tu dispositivo; nunca se envían a nuestros servidores</td></tr>
       <tr><td>Preferencias (tema claro u oscuro) y sesión iniciada</td><td>Uso de la app</td><td>Funcionamiento de la app</td><td>Solo en tu dispositivo</td></tr>
       <tr><td>Datos técnicos: dirección IP, tipo de dispositivo o navegador, sistema operativo, versión de la app y registros de conexión</td><td>Se generan automáticamente al conectarse a nuestros servicios</td><td>Entregar la versión web y las actualizaciones de la app, mantener el servicio funcionando y prevenir abusos</td><td>Proveedores de infraestructura (Supabase y Expo)</td></tr>
       <tr><td>Estado de la cuenta: rol, fechas de alta y de último ingreso, suspensión y registro de las acciones de un administrador sobre tu cuenta</td><td>Se generan al usar o administrar la cuenta</td><td>Dar soporte, prevenir abusos y dejar constancia de los cambios</td><td>Servidores de Supabase</td></tr>
@@ -105,15 +106,15 @@
 
   <h2 id="dispositivo">5. Datos en tu dispositivo</h2>
   <h3>En la app para Android e iOS</h3>
-  <p>El contenido clínico (vademécum, CIE-10, calculadoras e interacciones) está en una base de datos local, así que la mayor parte de la app funciona sin conexión. En el almacenamiento interno de la app también se guardan tu sesión, una copia de tu perfil y tus favoritos, tus preferencias y tus notas.</p>
+  <p>El contenido clínico (vademécum, CIE-10, calculadoras e interacciones) está en una base de datos local, así que la mayor parte de la app funciona sin conexión. En el almacenamiento interno de la app también se guardan tu sesión, una copia de tu perfil y tus favoritos, tus consultas recientes, tus preferencias y tus notas.</p>
   <div class="note">
     <p><strong>Sobre las notas:</strong> se guardan sin cifrar en tu dispositivo, no se sincronizan con tu cuenta y se pierden al desinstalar la app. Cualquier persona con acceso a tu teléfono podría leerlas. No incluyas datos que identifiquen a pacientes. La app te lo recuerda antes de escribir tu primera nota.</p>
   </div>
-  <p>Al cerrar sesión se borran de la app tu perfil y tus favoritos. Al desinstalarla se borran todos los datos locales.</p>
+  <p>Al cerrar sesión se borran de la app tu perfil, tus favoritos y tus consultas recientes, que también podés borrar cuando quieras desde la pantalla de inicio. Al desinstalarla se borran todos los datos locales.</p>
   <h3>En la versión web</h3>
-  <p>El contenido clínico se descarga al abrir la página, por lo que se necesita conexión. Tu sesión, una copia de tu perfil y tus favoritos, tus preferencias y tus notas se guardan en el almacenamiento local de tu navegador. Lo usamos solo para que la app funcione; no usamos cookies publicitarias ni de seguimiento.</p>
+  <p>El contenido clínico se descarga al abrir la página, por lo que se necesita conexión. Tu sesión, una copia de tu perfil y tus favoritos, tus consultas recientes, tus preferencias y tus notas se guardan en el almacenamiento local de tu navegador. Lo usamos solo para que la app funcione; no usamos cookies publicitarias ni de seguimiento.</p>
   <div class="note">
-    <p><strong>Si usás una computadora compartida:</strong> cerrá sesión al terminar. Al hacerlo se borran del navegador tu sesión, tu perfil y tus favoritos, pero <strong>tus notas y preferencias no se borran</strong>, y cualquier persona que use ese navegador podría leerlas. Para eliminarlas, borrá los datos del sitio desde la configuración del navegador. No escribas notas en equipos que no sean tuyos.</p>
+    <p><strong>Si usás una computadora compartida:</strong> cerrá sesión al terminar. Al hacerlo se borran del navegador tu sesión, tu perfil, tus favoritos y tus consultas recientes, pero <strong>tus notas y preferencias no se borran</strong>, y cualquier persona que use ese navegador podría leerlas. Para eliminarlas, borrá los datos del sitio desde la configuración del navegador. No escribas notas en equipos que no sean tuyos.</p>
     <p>Las notas de la web tampoco se cifran ni se sincronizan con tu cuenta. Algunos navegadores borran estos datos por su cuenta tras un tiempo sin uso.</p>
   </div>
 
